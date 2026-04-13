@@ -79,8 +79,8 @@
 <h2>📫 Connect With Me</h2>
 
 <p>
-  📧 Email: your-email@example.com <br/>
-  🔗 LinkedIn: Add your profile <br/>
+  📧 Email: rupeshkumar99a@gmail.com <br/>
+  🔗 LinkedIn: https://linkedin.com/in/rupesh27cse <br/>
 </p>
 
 ---
